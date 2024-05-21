@@ -29,5 +29,6 @@ export class EmpresaService {
   }
   delete(id: number): Observable<string> {
     return this.http.delete<string>(`${this.baseUrl}/${id}`);
+    
   }
 }
