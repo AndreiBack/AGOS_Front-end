@@ -9,7 +9,7 @@ export class Usuario {
     celular !: string;
     tituloEleitor !: string;
     senha !: string;
-    token!: string;
+    access_token!: string;
     role!: string;
     nomePai !: string;
     nomeMae !: string;

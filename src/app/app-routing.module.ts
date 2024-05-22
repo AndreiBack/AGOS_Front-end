@@ -8,14 +8,15 @@ import { ObraFormComponent } from './components/Obra/obra-form/obra-form.compone
 import { RegisterComponent } from './components/sistema/register/register.component';
 import { UsuarioPerfilComponent } from './components/usuario/usuario-perfil/usuario-perfil.component';
 import { rotaGuardGuard } from './guards/rota-guard.guard';
+import { AuthGuard } from './utility/app.guard';
 
 const routes: Routes = [
   {path: "", redirectTo: "list/obra", pathMatch: "full"},
   {path: "list/:type", component: ListComponent},
-  {path:"login", component: LoginComponent},
+  {path:"login", component: LoginComponent, },
   {path:"register", component: RegisterComponent},
   {path:"recuperar-senha", component: RecuperaSenhaComponent},
-  {path:"obra/:id", component: ObraPerfilComponent, canActivate:[rotaGuardGuard]},
+  {path:"obra/:id", component: ObraPerfilComponent, },
   {path: 'obra/form/:id', component: ObraFormComponent},
   {path: 'usuario/:id', component: UsuarioPerfilComponent},
   {path: 'usuario/form/:id', component: RegisterComponent}

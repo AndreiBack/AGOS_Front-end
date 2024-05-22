@@ -36,7 +36,7 @@ export class LoginComponent {
     this.loginService.logar(this.login).subscribe({
       next: usuario => { 
         console.log(usuario);
-        this.loginService.addToken(usuario.token);
+        this.loginService.addToken(usuario.access_token);
         this.roteador.navigate(['list/obra']);
       },
       error: erro => {

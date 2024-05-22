@@ -1,4 +1,4 @@
-import { NgModule } from '@angular/core';
+import { APP_INITIALIZER, NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
@@ -17,6 +17,8 @@ import { NgxMaskDirective, provideNgxMask } from 'ngx-mask';
 import { UsuarioPerfilComponent } from './components/usuario/usuario-perfil/usuario-perfil.component';
 import { LoginService } from './service/login-service/login.service';
 import { httpInterceptorProviders } from './interceptors/http-interceptor.service';
+import { KeycloakAngularModule, KeycloakService } from 'keycloak-angular';
+import { initializeKeycloak } from './utility/app.init';
 
 
 @NgModule({
@@ -28,7 +30,6 @@ import { httpInterceptorProviders } from './interceptors/http-interceptor.servic
     ListComponent,
     ObraPerfilComponent,
     ObraFormComponent,
-    ObraPerfilComponent,
     RecuperaSenhaDetailsComponent,
     RegisterComponent,
     UsuarioPerfilComponent,
@@ -40,12 +41,14 @@ import { httpInterceptorProviders } from './interceptors/http-interceptor.servic
     NgbModule,
     HttpClientModule,
     NgxMaskDirective,
-    ReactiveFormsModule
+    ReactiveFormsModule,
+    KeycloakAngularModule
   ],
   providers: [
+  
     LoginService,
     httpInterceptorProviders,
-    provideNgxMask({  })
+    provideNgxMask()
   ],
   bootstrap: [AppComponent]
 })
