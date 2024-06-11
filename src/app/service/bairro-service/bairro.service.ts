@@ -8,7 +8,7 @@ import { Bairro } from 'src/app/models/bairro-model/bairro';
 })
 export class BairroService {
 
-  private baseUrl = 'http://localhost:8081/api/bairro';
+  private baseUrl = '/api/bairro';
 
   constructor(private http: HttpClient) {}
 

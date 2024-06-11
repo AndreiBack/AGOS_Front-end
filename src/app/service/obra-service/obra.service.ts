@@ -7,7 +7,7 @@ import { Obra } from 'src/app/models/obra-model/obra';
   providedIn: 'root'
 })
 export class ObraService {
-  private baseUrl = 'http://localhost:8081/api/obra';
+  private baseUrl = '/api/obra';
 
   constructor(private http: HttpClient) {}
 

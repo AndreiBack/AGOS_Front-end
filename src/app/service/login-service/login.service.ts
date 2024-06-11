@@ -10,7 +10,7 @@ import { JwtPayload, jwtDecode } from "jwt-decode";
 })
 export class LoginService {
 
-  api : string = 'http://192.168.56.108:8080/realms/RealmBack/protocol/openid-connect/token';
+  api : string = 'http://192.168.8.120:8080/realms/RealmBack/protocol/openid-connect/token';
 
   http = inject(HttpClient);
 

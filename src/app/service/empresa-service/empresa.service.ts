@@ -7,7 +7,7 @@ import { Empresa } from 'src/app/models/empresa-model/empresa';
 })
 export class EmpresaService {
 
-  private baseUrl = 'http://localhost:8081/api/empresa';
+  private baseUrl = '/api/empresa';
 
   constructor(private http: HttpClient) {}
 
