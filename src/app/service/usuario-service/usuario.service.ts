@@ -7,7 +7,7 @@ import { Usuario } from '../../models/usuario-model/usuario';
   providedIn: 'root',
 })
 export class UsuarioService {
-  private baseUrl = 'http://localhost:8080/api/usuario';
+  private baseUrl = 'http://54.233.166.143/api/usuario';
 
   constructor(private http: HttpClient) {}
 

@@ -10,7 +10,7 @@ import { JwtPayload, jwtDecode } from "jwt-decode";
 })
 export class LoginService {
 
-api : string = 'http://localhost:8080/api/login';
+api : string = 'http://54.233.166.143/api/login';
 
 http = inject(HttpClient);
 
