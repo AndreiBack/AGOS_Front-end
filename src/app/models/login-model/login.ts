@@ -1,6 +1,6 @@
 export class Login {
 
-    email!: string;
+    username!: string;
     senha!: string;
 
 }

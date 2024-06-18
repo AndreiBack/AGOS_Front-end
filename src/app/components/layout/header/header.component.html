@@ -47,9 +47,11 @@
         </div>
 
 
-        <div class="col-3 mx-3" id="div-login" *ngIf="!usuario.id">
-            <button [routerLink]="['/login']" id="btn-signin" name="signIn">Login</button>
-            <button [routerLink]="['/register']" routerLinkActive="router-link-active" id="btn-subscribe" name="subscribe">Cadastre-se</button>
-        </div>
+        <div class="col-3 mx-3" id="div-login" *ngIf="!estaLogado" >
+            <button (click)="login()" id="btn-signin" name="login">Login</button></div>
+<div class="col-3 mx-3" id="div-login" *ngIf="estaLogado" >
+    <button (click)="logout()" id="btn-signin" name="logout">Logout</button>
+</div>
+
     </div>
 </header>
